@@ -1,5 +1,5 @@
-# 💫 About Me:
-aspiring Software Engineer with a strong interest in building clean, scalable, and user-focused web applications. Currently, I'm working as a Front-end AI Engineer at FlyRank AI, where I build interfaces that make AI-powered products intuitive and fast to use.<br><br>My journey in tech started with curiosity about how things work on the web, and it has grown into a passion for full-stack development and problem solving
+#  About Me:
+Aspiring Software Engineer with a strong interest in building clean, scalable, and user-focused web applications. Currently, I'm working as a Front-end AI Engineer at FlyRank AI, where I build interfaces that make AI-powered products intuitive and fast to use.<br><br>My journey in tech started with curiosity about how things work on the web, and it has grown into a passion for full-stack development and problem solving
 
 
 ## 🌐 Socials:
